@@ -1,29 +1,29 @@
 {
   "schemaVersion": 1,
   "login": "u7-u7",
-  "updatedAt": "2026-12-01T19:50:06.100Z",
+  "updatedAt": "2026-12-03T00:59:15.446Z",
   "prs": {
-    "total": 160,
+    "total": 172,
     "merged": 78,
-    "open": 70,
+    "open": 82,
     "closed": 12,
     "draft": 0,
     "projects": 17,
     "repositories": [
+      {
+        "name": "Tencent/WeKnora",
+        "total": 54,
+        "merged": 35,
+        "open": 16,
+        "closed": 3,
+        "draft": 0
+      },
       {
         "name": "Tencent-Hunyuan/Hy-Memory",
         "total": 49,
         "merged": 32,
         "open": 12,
         "closed": 5,
-        "draft": 0
-      },
-      {
-        "name": "Tencent/WeKnora",
-        "total": 43,
-        "merged": 35,
-        "open": 5,
-        "closed": 3,
         "draft": 0
       },
       {
@@ -83,6 +83,14 @@
         "draft": 0
       },
       {
+        "name": "MoonshotAI/FlashKDA",
+        "total": 3,
+        "merged": 1,
+        "open": 2,
+        "closed": 0,
+        "draft": 0
+      },
+      {
         "name": "cloudwego/eino-ext",
         "total": 2,
         "merged": 0,
@@ -103,14 +111,6 @@
         "total": 2,
         "merged": 0,
         "open": 2,
-        "closed": 0,
-        "draft": 0
-      },
-      {
-        "name": "MoonshotAI/FlashKDA",
-        "total": 2,
-        "merged": 1,
-        "open": 1,
         "closed": 0,
         "draft": 0
       },
@@ -148,10 +148,6 @@
       }
     ],
     "recentMergedByDay": [
-      {
-        "day": "2026-11-03",
-        "count": 0
-      },
       {
         "day": "2026-11-04",
         "count": 0
@@ -267,13 +263,17 @@
       {
         "day": "2026-12-02",
         "count": 0
+      },
+      {
+        "day": "2026-12-03",
+        "count": 0
       }
     ]
   },
   "commits": {
-    "total": 411,
+    "total": 424,
     "year": 2026,
-    "yearTotal": 130,
+    "yearTotal": 143,
     "since": "2022-10",
     "months": [
       {
@@ -478,7 +478,7 @@
       },
       {
         "month": "2026-12",
-        "count": 0
+        "count": 13
       }
     ]
   }
