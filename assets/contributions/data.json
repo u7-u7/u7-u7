@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
   "login": "u7-u7",
-  "updatedAt": "2026-12-03T00:59:15.446Z",
+  "updatedAt": "2026-12-04T03:31:24.783Z",
   "prs": {
-    "total": 172,
+    "total": 182,
     "merged": 78,
-    "open": 82,
+    "open": 92,
     "closed": 12,
     "draft": 0,
-    "projects": 17,
+    "projects": 19,
     "repositories": [
       {
         "name": "Tencent/WeKnora",
-        "total": 54,
+        "total": 58,
         "merged": 35,
-        "open": 16,
+        "open": 20,
         "closed": 3,
         "draft": 0
       },
@@ -91,6 +91,22 @@
         "draft": 0
       },
       {
+        "name": "TencentCloud/Octop",
+        "total": 3,
+        "merged": 0,
+        "open": 3,
+        "closed": 0,
+        "draft": 0
+      },
+      {
+        "name": "TencentCloud/octop-memory",
+        "total": 3,
+        "merged": 0,
+        "open": 3,
+        "closed": 0,
+        "draft": 0
+      },
+      {
         "name": "cloudwego/eino-ext",
         "total": 2,
         "merged": 0,
@@ -148,10 +164,6 @@
       }
     ],
     "recentMergedByDay": [
-      {
-        "day": "2026-11-04",
-        "count": 0
-      },
       {
         "day": "2026-11-05",
         "count": 1
@@ -267,13 +279,17 @@
       {
         "day": "2026-12-03",
         "count": 0
+      },
+      {
+        "day": "2026-12-04",
+        "count": 0
       }
     ]
   },
   "commits": {
-    "total": 424,
+    "total": 428,
     "year": 2026,
-    "yearTotal": 143,
+    "yearTotal": 147,
     "since": "2022-10",
     "months": [
       {
@@ -478,7 +494,7 @@
       },
       {
         "month": "2026-12",
-        "count": 13
+        "count": 17
       }
     ]
   }
