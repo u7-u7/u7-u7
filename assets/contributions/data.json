@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "login": "u7-u7",
-  "updatedAt": "2026-12-08T13:37:53.959Z",
+  "updatedAt": "2026-12-09T15:23:19.561Z",
   "prs": {
     "total": 182,
     "merged": 78,
@@ -165,10 +165,6 @@
     ],
     "recentMergedByDay": [
       {
-        "day": "2026-11-09",
-        "count": 7
-      },
-      {
         "day": "2026-11-10",
         "count": 5
       },
@@ -283,13 +279,17 @@
       {
         "day": "2026-12-08",
         "count": 0
+      },
+      {
+        "day": "2026-12-09",
+        "count": 0
       }
     ]
   },
   "commits": {
-    "total": 428,
+    "total": 429,
     "year": 2026,
-    "yearTotal": 147,
+    "yearTotal": 148,
     "since": "2022-10",
     "months": [
       {
@@ -494,7 +494,7 @@
       },
       {
         "month": "2026-12",
-        "count": 17
+        "count": 18
       }
     ]
   }
