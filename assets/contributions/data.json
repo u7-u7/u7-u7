@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "login": "u7-u7",
-  "updatedAt": "2026-12-18T08:41:28.742Z",
+  "updatedAt": "2026-12-19T08:27:55.193Z",
   "prs": {
-    "total": 182,
+    "total": 184,
     "merged": 80,
-    "open": 90,
+    "open": 92,
     "closed": 12,
     "draft": 0,
-    "projects": 19,
+    "projects": 20,
     "repositories": [
       {
         "name": "Tencent/WeKnora",
@@ -67,6 +67,14 @@
         "draft": 0
       },
       {
+        "name": "TencentCloud/octop-memory",
+        "total": 4,
+        "merged": 0,
+        "open": 4,
+        "closed": 0,
+        "draft": 0
+      },
+      {
         "name": "wangjicheng2004/dsh-desktop",
         "total": 4,
         "merged": 3,
@@ -92,14 +100,6 @@
       },
       {
         "name": "TencentCloud/Octop",
-        "total": 3,
-        "merged": 0,
-        "open": 3,
-        "closed": 0,
-        "draft": 0
-      },
-      {
-        "name": "TencentCloud/octop-memory",
         "total": 3,
         "merged": 0,
         "open": 3,
@@ -155,6 +155,14 @@
         "draft": 0
       },
       {
+        "name": "bytedance/sonic",
+        "total": 1,
+        "merged": 0,
+        "open": 1,
+        "closed": 0,
+        "draft": 0
+      },
+      {
         "name": "loks666/get_jobs",
         "total": 1,
         "merged": 1,
@@ -164,10 +172,6 @@
       }
     ],
     "recentMergedByDay": [
-      {
-        "day": "2026-11-19",
-        "count": 0
-      },
       {
         "day": "2026-11-20",
         "count": 0
@@ -282,6 +286,10 @@
       },
       {
         "day": "2026-12-18",
+        "count": 0
+      },
+      {
+        "day": "2026-12-19",
         "count": 0
       }
     ]
