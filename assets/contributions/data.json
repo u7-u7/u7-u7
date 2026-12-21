@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "login": "u7-u7",
-  "updatedAt": "2026-12-20T08:40:49.449Z",
+  "updatedAt": "2026-12-21T09:32:19.217Z",
   "prs": {
-    "total": 196,
-    "merged": 80,
-    "open": 104,
+    "total": 209,
+    "merged": 86,
+    "open": 111,
     "closed": 12,
     "draft": 0,
-    "projects": 31,
+    "projects": 41,
     "repositories": [
       {
         "name": "Tencent/WeKnora",
@@ -107,6 +107,30 @@
         "draft": 0
       },
       {
+        "name": "ant-design/x",
+        "total": 2,
+        "merged": 2,
+        "open": 0,
+        "closed": 0,
+        "draft": 0
+      },
+      {
+        "name": "antvis/G6",
+        "total": 2,
+        "merged": 0,
+        "open": 2,
+        "closed": 0,
+        "draft": 0
+      },
+      {
+        "name": "antvis/L7",
+        "total": 2,
+        "merged": 2,
+        "open": 0,
+        "closed": 0,
+        "draft": 0
+      },
+      {
         "name": "cloudwego/eino-ext",
         "total": 2,
         "merged": 0,
@@ -135,6 +159,14 @@
         "total": 2,
         "merged": 0,
         "open": 2,
+        "closed": 0,
+        "draft": 0
+      },
+      {
+        "name": "airbnb/lottie-ios",
+        "total": 1,
+        "merged": 0,
+        "open": 1,
         "closed": 0,
         "draft": 0
       },
@@ -211,6 +243,14 @@
         "draft": 0
       },
       {
+        "name": "bytedance/xgplayer",
+        "total": 1,
+        "merged": 0,
+        "open": 1,
+        "closed": 0,
+        "draft": 0
+      },
+      {
         "name": "loks666/get_jobs",
         "total": 1,
         "merged": 1,
@@ -229,6 +269,30 @@
       {
         "name": "modelscope/FunASR",
         "total": 1,
+        "merged": 1,
+        "open": 0,
+        "closed": 0,
+        "draft": 0
+      },
+      {
+        "name": "NervJS/taro",
+        "total": 1,
+        "merged": 0,
+        "open": 1,
+        "closed": 0,
+        "draft": 0
+      },
+      {
+        "name": "redis/node-redis",
+        "total": 1,
+        "merged": 0,
+        "open": 1,
+        "closed": 0,
+        "draft": 0
+      },
+      {
+        "name": "Tencent/tdesign-react",
+        "total": 1,
         "merged": 0,
         "open": 1,
         "closed": 0,
@@ -236,6 +300,22 @@
       },
       {
         "name": "Tencent/tmagic-editor",
+        "total": 1,
+        "merged": 0,
+        "open": 1,
+        "closed": 0,
+        "draft": 0
+      },
+      {
+        "name": "vercel/nft",
+        "total": 1,
+        "merged": 0,
+        "open": 1,
+        "closed": 0,
+        "draft": 0
+      },
+      {
+        "name": "vercel/streamdown",
         "total": 1,
         "merged": 0,
         "open": 1,
@@ -253,17 +333,13 @@
       {
         "name": "web-infra-dev/rspress",
         "total": 1,
-        "merged": 0,
-        "open": 1,
+        "merged": 1,
+        "open": 0,
         "closed": 0,
         "draft": 0
       }
     ],
     "recentMergedByDay": [
-      {
-        "day": "2026-11-21",
-        "count": 0
-      },
       {
         "day": "2026-11-22",
         "count": 0
@@ -378,14 +454,18 @@
       },
       {
         "day": "2026-12-20",
-        "count": 0
+        "count": 3
+      },
+      {
+        "day": "2026-12-21",
+        "count": 3
       }
     ]
   },
   "commits": {
-    "total": 431,
+    "total": 437,
     "year": 2026,
-    "yearTotal": 150,
+    "yearTotal": 156,
     "since": "2022-10",
     "months": [
       {
@@ -590,7 +670,7 @@
       },
       {
         "month": "2026-12",
-        "count": 20
+        "count": 26
       }
     ]
   }
