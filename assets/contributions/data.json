@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "login": "u7-u7",
-  "updatedAt": "2026-12-21T09:32:19.217Z",
+  "updatedAt": "2026-12-22T09:27:50.173Z",
   "prs": {
-    "total": 209,
-    "merged": 86,
-    "open": 111,
+    "total": 210,
+    "merged": 91,
+    "open": 107,
     "closed": 12,
     "draft": 0,
     "projects": 41,
@@ -20,9 +20,9 @@
       },
       {
         "name": "Tencent-Hunyuan/Hy-Memory",
-        "total": 49,
+        "total": 50,
         "merged": 32,
-        "open": 12,
+        "open": 13,
         "closed": 5,
         "draft": 0
       },
@@ -165,8 +165,8 @@
       {
         "name": "airbnb/lottie-ios",
         "total": 1,
-        "merged": 0,
-        "open": 1,
+        "merged": 1,
+        "open": 0,
         "closed": 0,
         "draft": 0
       },
@@ -197,8 +197,8 @@
       {
         "name": "antvis/G2",
         "total": 1,
-        "merged": 0,
-        "open": 1,
+        "merged": 1,
+        "open": 0,
         "closed": 0,
         "draft": 0
       },
@@ -245,8 +245,8 @@
       {
         "name": "bytedance/xgplayer",
         "total": 1,
-        "merged": 0,
-        "open": 1,
+        "merged": 1,
+        "open": 0,
         "closed": 0,
         "draft": 0
       },
@@ -317,16 +317,16 @@
       {
         "name": "vercel/streamdown",
         "total": 1,
-        "merged": 0,
-        "open": 1,
+        "merged": 1,
+        "open": 0,
         "closed": 0,
         "draft": 0
       },
       {
         "name": "web-infra-dev/rslib",
         "total": 1,
-        "merged": 0,
-        "open": 1,
+        "merged": 1,
+        "open": 0,
         "closed": 0,
         "draft": 0
       },
@@ -340,10 +340,6 @@
       }
     ],
     "recentMergedByDay": [
-      {
-        "day": "2026-11-22",
-        "count": 0
-      },
       {
         "day": "2026-11-23",
         "count": 0
@@ -458,14 +454,18 @@
       },
       {
         "day": "2026-12-21",
-        "count": 3
+        "count": 7
+      },
+      {
+        "day": "2026-12-22",
+        "count": 1
       }
     ]
   },
   "commits": {
-    "total": 437,
+    "total": 442,
     "year": 2026,
-    "yearTotal": 156,
+    "yearTotal": 161,
     "since": "2022-10",
     "months": [
       {
@@ -670,7 +670,7 @@
       },
       {
         "month": "2026-12",
-        "count": 26
+        "count": 31
       }
     ]
   }
