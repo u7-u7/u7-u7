@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "login": "u7-u7",
-  "updatedAt": "2026-12-23T09:01:11.450Z",
+  "updatedAt": "2026-12-24T09:14:21.292Z",
   "prs": {
     "total": 210,
-    "merged": 91,
-    "open": 107,
+    "merged": 92,
+    "open": 106,
     "closed": 12,
     "draft": 0,
     "projects": 41,
@@ -301,8 +301,8 @@
       {
         "name": "Tencent/tmagic-editor",
         "total": 1,
-        "merged": 0,
-        "open": 1,
+        "merged": 1,
+        "open": 0,
         "closed": 0,
         "draft": 0
       },
@@ -340,10 +340,6 @@
       }
     ],
     "recentMergedByDay": [
-      {
-        "day": "2026-11-24",
-        "count": 1
-      },
       {
         "day": "2026-11-25",
         "count": 0
@@ -459,13 +455,17 @@
       {
         "day": "2026-12-23",
         "count": 0
+      },
+      {
+        "day": "2026-12-24",
+        "count": 1
       }
     ]
   },
   "commits": {
-    "total": 442,
+    "total": 443,
     "year": 2026,
-    "yearTotal": 161,
+    "yearTotal": 162,
     "since": "2022-10",
     "months": [
       {
@@ -670,7 +670,7 @@
       },
       {
         "month": "2026-12",
-        "count": 31
+        "count": 32
       }
     ]
   }
