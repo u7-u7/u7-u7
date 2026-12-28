@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "login": "u7-u7",
-  "updatedAt": "2026-12-27T09:20:16.262Z",
+  "updatedAt": "2026-12-28T10:15:30.937Z",
   "prs": {
-    "total": 210,
+    "total": 218,
     "merged": 95,
-    "open": 103,
+    "open": 111,
     "closed": 12,
     "draft": 0,
-    "projects": 41,
+    "projects": 42,
     "repositories": [
       {
         "name": "Tencent/WeKnora",
@@ -91,6 +91,22 @@
         "draft": 0
       },
       {
+        "name": "antvis/G6",
+        "total": 3,
+        "merged": 2,
+        "open": 1,
+        "closed": 0,
+        "draft": 0
+      },
+      {
+        "name": "antvis/L7",
+        "total": 3,
+        "merged": 2,
+        "open": 1,
+        "closed": 0,
+        "draft": 0
+      },
+      {
         "name": "deepseek-ai/DeepInfer",
         "total": 3,
         "merged": 0,
@@ -107,6 +123,22 @@
         "draft": 0
       },
       {
+        "name": "airbnb/lottie-ios",
+        "total": 2,
+        "merged": 1,
+        "open": 1,
+        "closed": 0,
+        "draft": 0
+      },
+      {
+        "name": "ant-design/pro-components",
+        "total": 2,
+        "merged": 1,
+        "open": 1,
+        "closed": 0,
+        "draft": 0
+      },
+      {
         "name": "ant-design/x",
         "total": 2,
         "merged": 2,
@@ -115,18 +147,10 @@
         "draft": 0
       },
       {
-        "name": "antvis/G6",
+        "name": "bytedance/xgplayer",
         "total": 2,
-        "merged": 2,
-        "open": 0,
-        "closed": 0,
-        "draft": 0
-      },
-      {
-        "name": "antvis/L7",
-        "total": 2,
-        "merged": 2,
-        "open": 0,
+        "merged": 1,
+        "open": 1,
         "closed": 0,
         "draft": 0
       },
@@ -163,10 +187,18 @@
         "draft": 0
       },
       {
-        "name": "airbnb/lottie-ios",
-        "total": 1,
+        "name": "Tencent/tmagic-editor",
+        "total": 2,
         "merged": 1,
-        "open": 0,
+        "open": 1,
+        "closed": 0,
+        "draft": 0
+      },
+      {
+        "name": "vercel/streamdown",
+        "total": 2,
+        "merged": 1,
+        "open": 1,
         "closed": 0,
         "draft": 0
       },
@@ -183,14 +215,6 @@
         "total": 1,
         "merged": 0,
         "open": 1,
-        "closed": 0,
-        "draft": 0
-      },
-      {
-        "name": "ant-design/pro-components",
-        "total": 1,
-        "merged": 1,
-        "open": 0,
         "closed": 0,
         "draft": 0
       },
@@ -243,14 +267,6 @@
         "draft": 0
       },
       {
-        "name": "bytedance/xgplayer",
-        "total": 1,
-        "merged": 1,
-        "open": 0,
-        "closed": 0,
-        "draft": 0
-      },
-      {
         "name": "loks666/get_jobs",
         "total": 1,
         "merged": 1,
@@ -299,10 +315,10 @@
         "draft": 0
       },
       {
-        "name": "Tencent/tmagic-editor",
+        "name": "umijs/umi",
         "total": 1,
-        "merged": 1,
-        "open": 0,
+        "merged": 0,
+        "open": 1,
         "closed": 0,
         "draft": 0
       },
@@ -311,14 +327,6 @@
         "total": 1,
         "merged": 0,
         "open": 1,
-        "closed": 0,
-        "draft": 0
-      },
-      {
-        "name": "vercel/streamdown",
-        "total": 1,
-        "merged": 1,
-        "open": 0,
         "closed": 0,
         "draft": 0
       },
@@ -340,10 +348,6 @@
       }
     ],
     "recentMergedByDay": [
-      {
-        "day": "2026-11-28",
-        "count": 0
-      },
       {
         "day": "2026-11-29",
         "count": 0
@@ -459,13 +463,17 @@
       {
         "day": "2026-12-27",
         "count": 0
+      },
+      {
+        "day": "2026-12-28",
+        "count": 0
       }
     ]
   },
   "commits": {
-    "total": 446,
+    "total": 448,
     "year": 2026,
-    "yearTotal": 165,
+    "yearTotal": 167,
     "since": "2022-10",
     "months": [
       {
@@ -670,7 +678,7 @@
       },
       {
         "month": "2026-12",
-        "count": 35
+        "count": 37
       }
     ]
   }
