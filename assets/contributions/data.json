@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "login": "u7-u7",
-  "updatedAt": "2026-12-30T09:47:44.089Z",
+  "updatedAt": "2026-12-31T09:47:29.626Z",
   "prs": {
     "total": 231,
-    "merged": 103,
-    "open": 115,
+    "merged": 106,
+    "open": 112,
     "closed": 13,
     "draft": 0,
     "projects": 47,
@@ -165,8 +165,8 @@
       {
         "name": "ant-design/pro-components",
         "total": 2,
-        "merged": 1,
-        "open": 1,
+        "merged": 2,
+        "open": 0,
         "closed": 0,
         "draft": 0
       },
@@ -237,8 +237,8 @@
       {
         "name": "antvis/AVA",
         "total": 1,
-        "merged": 0,
-        "open": 1,
+        "merged": 1,
+        "open": 0,
         "closed": 0,
         "draft": 0
       },
@@ -341,8 +341,8 @@
       {
         "name": "Tencent/tdesign-miniprogram",
         "total": 1,
-        "merged": 0,
-        "open": 1,
+        "merged": 1,
+        "open": 0,
         "closed": 0,
         "draft": 0
       },
@@ -388,10 +388,6 @@
       }
     ],
     "recentMergedByDay": [
-      {
-        "day": "2026-12-01",
-        "count": 0
-      },
       {
         "day": "2026-12-02",
         "count": 0
@@ -506,14 +502,18 @@
       },
       {
         "day": "2026-12-30",
-        "count": 4
+        "count": 6
+      },
+      {
+        "day": "2026-12-31",
+        "count": 1
       }
     ]
   },
   "commits": {
-    "total": 466,
+    "total": 469,
     "year": 2026,
-    "yearTotal": 185,
+    "yearTotal": 188,
     "since": "2022-10",
     "months": [
       {
@@ -718,7 +718,7 @@
       },
       {
         "month": "2026-12",
-        "count": 55
+        "count": 58
       }
     ]
   }
