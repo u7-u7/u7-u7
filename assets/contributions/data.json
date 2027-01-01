@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "login": "u7-u7",
-  "updatedAt": "2026-12-31T09:47:29.626Z",
+  "updatedAt": "2027-01-01T10:07:22.159Z",
   "prs": {
     "total": 231,
-    "merged": 106,
-    "open": 112,
+    "merged": 107,
+    "open": 111,
     "closed": 13,
     "draft": 0,
     "projects": 47,
@@ -109,8 +109,8 @@
       {
         "name": "antvis/G2",
         "total": 3,
-        "merged": 2,
-        "open": 1,
+        "merged": 3,
+        "open": 0,
         "closed": 0,
         "draft": 0
       },
@@ -389,10 +389,6 @@
     ],
     "recentMergedByDay": [
       {
-        "day": "2026-12-02",
-        "count": 0
-      },
-      {
         "day": "2026-12-03",
         "count": 0
       },
@@ -506,14 +502,18 @@
       },
       {
         "day": "2026-12-31",
-        "count": 1
+        "count": 2
+      },
+      {
+        "day": "2027-01-01",
+        "count": 0
       }
     ]
   },
   "commits": {
-    "total": 469,
-    "year": 2026,
-    "yearTotal": 188,
+    "total": 479,
+    "year": 2027,
+    "yearTotal": 9,
     "since": "2022-10",
     "months": [
       {
@@ -718,7 +718,11 @@
       },
       {
         "month": "2026-12",
-        "count": 58
+        "count": 59
+      },
+      {
+        "month": "2027-01",
+        "count": 9
       }
     ]
   }
