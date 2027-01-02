@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "login": "u7-u7",
-  "updatedAt": "2027-01-01T10:07:22.159Z",
+  "updatedAt": "2027-01-02T01:49:06.837Z",
   "prs": {
-    "total": 231,
+    "total": 233,
     "merged": 107,
-    "open": 111,
+    "open": 113,
     "closed": 13,
     "draft": 0,
-    "projects": 47,
+    "projects": 49,
     "repositories": [
       {
         "name": "Tencent/WeKnora",
@@ -235,6 +235,14 @@
         "draft": 0
       },
       {
+        "name": "alibaba/skill-up",
+        "total": 1,
+        "merged": 0,
+        "open": 1,
+        "closed": 0,
+        "draft": 0
+      },
+      {
         "name": "antvis/AVA",
         "total": 1,
         "merged": 1,
@@ -323,6 +331,14 @@
         "draft": 0
       },
       {
+        "name": "pibotspace/PiBot",
+        "total": 1,
+        "merged": 0,
+        "open": 1,
+        "closed": 0,
+        "draft": 0
+      },
+      {
         "name": "redis/node-redis",
         "total": 1,
         "merged": 0,
@@ -388,10 +404,6 @@
       }
     ],
     "recentMergedByDay": [
-      {
-        "day": "2026-12-03",
-        "count": 0
-      },
       {
         "day": "2026-12-04",
         "count": 0
@@ -507,13 +519,17 @@
       {
         "day": "2027-01-01",
         "count": 0
+      },
+      {
+        "day": "2027-01-02",
+        "count": 0
       }
     ]
   },
   "commits": {
-    "total": 479,
+    "total": 480,
     "year": 2027,
-    "yearTotal": 9,
+    "yearTotal": 10,
     "since": "2022-10",
     "months": [
       {
@@ -722,7 +738,7 @@
       },
       {
         "month": "2027-01",
-        "count": 9
+        "count": 10
       }
     ]
   }
