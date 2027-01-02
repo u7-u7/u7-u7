@@ -7,29 +7,29 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=20&pause=1000&color=60A5FA&center=true&vCenter=true&width=720&lines=%E6%8A%8A%E6%83%B3%E6%B3%95%E5%81%9A%E6%88%90%E5%8F%AF%E9%9D%A0%E7%9A%84%E5%B7%A5%E5%85%B7%EF%BC%8C%E6%8A%8A%E9%87%8D%E5%A4%8D%E7%A0%94%E5%8F%91%E4%BA%A4%E7%BB%99%E6%99%BA%E8%83%BD%E4%BD%93%E3%80%82;Java+%2F+Spring+Boot+%E5%B7%A5%E7%A8%8B%E5%AE%9E%E8%B7%B5;AI+Agents+%26+Skills+%E5%B7%A5%E7%A8%8B%E5%8C%96%E6%8E%A2%E7%B4%A2;Build.+Learn.+Share." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=20&pause=1000&color=60A5FA&center=true&vCenter=true&width=720&lines=Turn+ideas+into+reliable+tools.;Automate+repetitive+development+with+agents.;Java+%2F+Spring+Boot+engineering;AI+Agents+%26+Skills+engineering;Build.+Learn.+Share." alt="Typing SVG" />
 </p>
 
 # 👨‍💻 About Me
 
-## 我是 **悠柒（u7）**，26届开发，目前在电商业务一线打工。
+## I'm **u7**, a Class of 2026 software developer working on e-commerce products.
 
-### 📝 **个人博客 [u7u7.top](https://u7u7.top/)**：记录从零接触、学习编程，到走进工作的一路成长
+### 📝 **Personal Blog [u7u7.top](https://u7u7.top/)**: documenting my journey from learning to code from scratch to working as a developer.
 
-### 🤖 正在探索 **AI Agent、可复用 Skills 与研发工作流自动化**，也在把 AI 能力做进日常使用的桌面工具
+### 🤖 Exploring **AI agents, reusable skills, and development workflow automation**, while bringing AI capabilities into everyday desktop tools.
 
-### 🌱 近期在维护 **Sapphire-CN、DeepSeek Harness Desktop**，并参与 **Agent 记忆、RAG 与浏览器自动化**相关开源项目
+### 🌱 Currently maintaining **Sapphire-CN and DeepSeek Harness Desktop**, and contributing to open-source projects in **agent memory, RAG, and browser automation**.
 
-### ☕ 践行 **Vibe Coding**：把灵感快速变成可用原型，再打磨成可维护的工程作品
+### ☕ Practicing **vibe coding**: quickly turning ideas into working prototypes, then refining them into maintainable software.
 
-### 🧩 相信真正有价值的代码，应当能被别人用起来、维护下去
+### 🧩 I believe valuable code is code that others can actually use and maintain.
 
 <a href="https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Au7-u7+-user%3Au7-u7&amp;type=pullrequests">
   <picture>
     <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/contributions/merged-prs-dark-mobile.svg" />
     <source media="(max-width: 600px)" srcset="./assets/contributions/merged-prs-light-mobile.svg" />
     <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/merged-prs-dark.svg" />
-    <img width="100%" src="./assets/contributions/merged-prs-light.svg" alt="公开上游已合并 PR 总数及近 30 天每日合并分布，点击查看明细" />
+    <img width="100%" src="./assets/contributions/merged-prs-light.svg" alt="Total merged public upstream pull requests and daily merges over the last 30 days. Click for details." />
   </picture>
 </a>
 
@@ -45,35 +45,35 @@
   <tbody>
     <tr>
       <td>🧭 <a href="https://github.com/u7-u7/Agent-Path">Agent-Path</a></td>
-      <td>面向 AI Agent 开发的个人学习站，整合学习路线、项目实践、每日打卡与面试题库，支持学习进度记录和个人题库管理。<a href="https://learn.u7u7.top">项目网站 ↗</a></td>
+      <td>A personal learning platform for AI agent development, combining learning paths, hands-on projects, daily check-ins, and interview questions, with progress tracking and a personal question bank. <a href="https://learn.u7u7.top">Project website ↗</a></td>
     </tr>
     <tr>
       <td>💎 <a href="https://github.com/u7-u7/Sapphire-CN">Sapphire-CN</a></td>
-      <td>基于 Sapphire 二次开发的 macOS 刘海工具：中文适配、Codex / Claude 订阅额度与第三方平台余额查询，修复 Helper 连接并完善应用内更新。<a href="https://sapphire.u7u7.top/">项目网站 ↗</a></td>
+      <td>A macOS notch utility based on Sapphire, with Chinese localization, Codex and Claude usage quotas, third-party balance tracking, Helper connection fixes, and improved in-app updates. <a href="https://sapphire.u7u7.top/">Project website ↗</a></td>
     </tr>
     <tr>
       <td>💻 <a href="https://github.com/u7-u7/dsh-desktop">DeepSeek Harness Desktop</a></td>
-      <td>参与开发并维护桌面客户端，支持一键启动、托盘常驻、换肤与 Skill 入口；向上游贡献内置运行时的独立 macOS 安装包。</td>
+      <td>Contributing to and maintaining the desktop client, with one-click launch, persistent tray access, themes, and a skills entry point; contributed a standalone macOS installer with an embedded runtime upstream.</td>
     </tr>
     <tr>
       <td>🧰 <a href="https://github.com/u7-u7/dev-skills">dev-skills</a></td>
-      <td>面向 Codex、Cursor、Claude Code 的个人 AI Skills 工具箱，覆盖需求分析、开发、代码审查、测试设计与可视化，并提供跨客户端安装和本地使用统计。</td>
+      <td>A personal AI skills toolkit for Codex, Cursor, and Claude Code, covering requirements analysis, development, code review, test design, and visualization, with cross-client installation and local usage statistics.</td>
     </tr>
     <tr>
-      <td>📄 <a href="https://github.com/u7-u7/developer-resume-writer">u7✌️同款简历 Skill</a></td>
-      <td>理解 Git 或本地项目，把项目证据整理成简历中的项目简介、技术栈与亮点；支持按目标岗位调整内容。</td>
+      <td>📄 <a href="https://github.com/u7-u7/developer-resume-writer">u7's Resume Writer Skill ✌️</a></td>
+      <td>Analyzes Git repositories or local projects and turns project evidence into resume summaries, tech stacks, and highlights tailored to target roles.</td>
     </tr>
     <tr>
-      <td>🌐 <a href="https://github.com/u7-u7/u7-u7.github.io">个人博客</a></td>
-      <td><a href="https://u7u7.top">u7u7.top</a>，记录从零学习编程到走进工作的成长，分享技术实践与折腾过程。</td>
+      <td>🌐 <a href="https://github.com/u7-u7/u7-u7.github.io">Personal Blog</a></td>
+      <td><a href="https://u7u7.top">u7u7.top</a>, documenting my journey from learning to code to working as a developer, with practical engineering notes and experiments.</td>
     </tr>
     <tr>
       <td>⚙️ <a href="https://github.com/u7-u7/dynamic-thread-pool">dynamic&#8209;thread&#8209;pool</a></td>
-      <td>基于 Spring Boot 的动态线程池管理系统，支持运行时调参、监控、通知与 Redis 配置。</td>
+      <td>A Spring Boot dynamic thread pool management system with runtime tuning, monitoring, notifications, and Redis-backed configuration.</td>
     </tr>
     <tr>
-      <td>🗺️ 旅游云 · <a href="https://github.com/u7-u7/LnTravelCloud">后端</a> / <a href="https://github.com/u7-u7/LnTravelVue">前端</a></td>
-      <td>面向景区分析与数据可视化的微服务后端及配套 Vue 前端实践。</td>
+      <td>🗺️ Travel Cloud · <a href="https://github.com/u7-u7/LnTravelCloud">Backend</a> / <a href="https://github.com/u7-u7/LnTravelVue">Frontend</a></td>
+      <td>A microservices backend and Vue frontend for tourist attraction analytics and data visualization.</td>
     </tr>
   </tbody>
 </table>
